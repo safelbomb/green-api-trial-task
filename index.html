@@ -11,84 +11,88 @@
     <div class="container">
       <h1>GREEN-API Demo</h1>
 
-      <!-- Credentials -->
-      <div class="card">
-        <h2>Instance credentials</h2>
-        <div class="grid-2">
-          <div class="field">
-            <label>idInstance</label>
-            <input id="idInstance" type="text" placeholder="1234567890" />
+      <div class="layout">
+        <div class="left-col">
+          <!-- Credentials -->
+          <div class="card">
+            <h2>Instance credentials</h2>
+            <div class="grid-2">
+              <div class="field">
+                <label>idInstance</label>
+                <input id="idInstance" type="text" placeholder="1234567890" />
+              </div>
+              <div class="field">
+                <label>apiTokenInstance</label>
+                <input id="apiToken" type="text" placeholder="your token" />
+              </div>
+            </div>
           </div>
-          <div class="field">
-            <label>apiTokenInstance</label>
-            <input id="apiToken" type="text" placeholder="your token" />
+
+          <!-- Account methods -->
+          <div class="card">
+            <h2>Account</h2>
+            <div class="grid-2">
+              <button onclick="getSettings()">getSettings</button>
+              <button onclick="getStateInstance()">getStateInstance</button>
+            </div>
+          </div>
+
+          <!-- sendMessage -->
+          <div class="card">
+            <h2>sendMessage</h2>
+            <div class="field">
+              <label>chatId</label>
+              <input id="sm-chatId" type="text" placeholder="79876543210@c.us" />
+            </div>
+            <div class="field">
+              <label>message</label>
+              <input id="sm-message" type="text" placeholder="Hello!" />
+            </div>
+            <button onclick="sendMessage()">sendMessage</button>
+          </div>
+
+          <!-- sendFileByUrl -->
+          <div class="card">
+            <h2>sendFileByUrl</h2>
+            <div class="field">
+              <label>chatId</label>
+              <input id="sf-chatId" type="text" placeholder="79876543210@c.us" />
+            </div>
+            <div class="field">
+              <label>urlFile</label>
+              <input
+                id="sf-url"
+                type="text"
+                placeholder="https://example.com/file.pdf"
+              />
+            </div>
+            <div class="grid-2">
+              <div class="field">
+                <label>fileName</label>
+                <input id="sf-name" type="text" placeholder="file.pdf" />
+              </div>
+              <div class="field">
+                <label>caption (optional)</label>
+                <input
+                  id="sf-caption"
+                  type="text"
+                  placeholder="Here is your file"
+                />
+              </div>
+            </div>
+            <button onclick="sendFileByUrl()">sendFileByUrl</button>
           </div>
         </div>
-      </div>
 
-      <!-- Account methods -->
-      <div class="card">
-        <h2>Account</h2>
-        <div class="grid-2">
-          <button onclick="getSettings()">getSettings</button>
-          <button onclick="getStateInstance()">getStateInstance</button>
+        <!-- Response -->
+        <div class="card response-col">
+          <h2>Response</h2>
+          <textarea
+            id="response"
+            readonly
+            placeholder="Response will appear here..."
+          ></textarea>
         </div>
-      </div>
-
-      <!-- sendMessage -->
-      <div class="card">
-        <h2>sendMessage</h2>
-        <div class="field">
-          <label>chatId</label>
-          <input id="sm-chatId" type="text" placeholder="79876543210@c.us" />
-        </div>
-        <div class="field">
-          <label>message</label>
-          <input id="sm-message" type="text" placeholder="Hello!" />
-        </div>
-        <button onclick="sendMessage()">sendMessage</button>
-      </div>
-
-      <!-- sendFileByUrl -->
-      <div class="card">
-        <h2>sendFileByUrl</h2>
-        <div class="field">
-          <label>chatId</label>
-          <input id="sf-chatId" type="text" placeholder="79876543210@c.us" />
-        </div>
-        <div class="field">
-          <label>urlFile</label>
-          <input
-            id="sf-url"
-            type="text"
-            placeholder="https://example.com/file.pdf"
-          />
-        </div>
-        <div class="grid-2">
-          <div class="field">
-            <label>fileName</label>
-            <input id="sf-name" type="text" placeholder="file.pdf" />
-          </div>
-          <div class="field">
-            <label>caption (optional)</label>
-            <input
-              id="sf-caption"
-              type="text"
-              placeholder="Here is your file"
-            />
-          </div>
-        </div>
-        <button onclick="sendFileByUrl()">sendFileByUrl</button>
-      </div>
-
-      <!-- Response -->
-      <div class="card">
-        <h2>Response</h2>
-        <textarea
-          id="response"
-          readonly
-          placeholder="Response will appear here..."
-        ></textarea>
       </div>
     </div>
 

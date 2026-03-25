@@ -11,9 +11,27 @@ body {
 }
 
 .container {
-  max-width: 700px;
+  max-width: 1200px;
   margin: 40px auto;
   padding: 0 16px;
+}
+
+.layout {
+  display: flex;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.left-col {
+  flex: 1;
+  min-width: 0;
+}
+
+.response-col {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
 }
 h1 {
   font-size: 20px;
@@ -85,9 +103,10 @@ button:disabled {
 
 #response {
   width: 100%;
-  height: 200px;
+  flex: 1;
+  min-height: 200px;
   font-family: monospace;
   font-size: 13px;
   background: #fafafa;
-  resize: vertical;
+  resize: none;
 }
